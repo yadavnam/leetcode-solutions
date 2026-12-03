@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-35%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-22%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-13%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-36%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-22%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-14%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -49,6 +49,7 @@
 | 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-11-25 |
 | 350 | [Intersection of Two Arrays II](problems/0350-Intersection-of-Two-Arrays-II) | 🟩 Easy | `Java` | 2026-11-14 |
 | 389 | [Find the Difference](problems/0389-Find-the-Difference) | 🟩 Easy | `Java` | 2026-11-27 |
+| 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-03 |
 | 560 | [Subarray Sum Equals K](problems/0560-Subarray-Sum-Equals-K) | 🟧 Medium | `Java` | 2026-11-21 |
 | 965 | [Univalued Binary Tree](problems/0965-Univalued-Binary-Tree) | 🟩 Easy | `Java` | 2026-11-04 |
 | 1207 | [Unique Number of Occurrences](problems/1207-Unique-Number-of-Occurrences) | 🟩 Easy | `Java` | 2026-10-24 |
