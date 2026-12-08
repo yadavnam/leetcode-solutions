@@ -33,11 +33,11 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 802 | [Find Eventual Safe States](problems/0802-Find-Eventual-Safe-States) | 🟧 Medium | `Java` | 2026-12-08 |
+| 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2315 | [Count Asterisks](problems/2315-Count-Asterisks) | 🟩 Easy | `Java` | 2026-12-07 |
 | 1021 | [Remove Outermost Parentheses](problems/1021-Remove-Outermost-Parentheses) | 🟩 Easy | `Java` | 2026-12-07 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-05 |
 | 1624 | [Largest Substring Between Two Equal Characters](problems/1624-Largest-Substring-Between-Two-Equal-Characters) | 🟩 Easy | `Java` | 2026-12-05 |
-| 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-03 |
 | 4125 | [Find the Mirror Exception](problems/4125-Find-the-Mirror-Exception) | 🟩 Easy | `Java` | 2026-12-02 |
 | 128 | [Longest Consecutive Sequence](problems/0128-Longest-Consecutive-Sequence) | 🟧 Medium | `Java` | 2026-12-02 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-11-29 |
@@ -91,7 +91,7 @@
 | 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-11-20 |
 | 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-11-22 |
 | 238 | [Product of Array Except Self](problems/0238-Product-of-Array-Except-Self) | 🟧 Medium | `Java` | 2026-11-20 |
-| 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-03 |
+| 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-08 |
 | 560 | [Subarray Sum Equals K](problems/0560-Subarray-Sum-Equals-K) | 🟧 Medium | `Java` | 2026-11-21 |
 | 802 | [Find Eventual Safe States](problems/0802-Find-Eventual-Safe-States) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2352 | [Equal Row and Column Pairs](problems/2352-Equal-Row-and-Column-Pairs) | 🟧 Medium | `Java` | 2026-10-29 |
