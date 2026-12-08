@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 802 | [Find Eventual Safe States](problems/0802-Find-Eventual-Safe-States) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2315 | [Count Asterisks](problems/2315-Count-Asterisks) | 🟩 Easy | `Java` | 2026-12-07 |
 | 1021 | [Remove Outermost Parentheses](problems/1021-Remove-Outermost-Parentheses) | 🟩 Easy | `Java` | 2026-12-07 |
@@ -40,7 +41,6 @@
 | 4125 | [Find the Mirror Exception](problems/4125-Find-the-Mirror-Exception) | 🟩 Easy | `Java` | 2026-12-02 |
 | 128 | [Longest Consecutive Sequence](problems/0128-Longest-Consecutive-Sequence) | 🟧 Medium | `Java` | 2026-12-02 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-11-29 |
-| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-11-29 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 26 solved</summary>
@@ -61,7 +61,7 @@
 | 1021 | [Remove Outermost Parentheses](problems/1021-Remove-Outermost-Parentheses) | 🟩 Easy | `Java` | 2026-12-07 |
 | 1207 | [Unique Number of Occurrences](problems/1207-Unique-Number-of-Occurrences) | 🟩 Easy | `Java` | 2026-10-24 |
 | 1512 | [Number of Good Pairs](problems/1512-Number-of-Good-Pairs) | 🟩 Easy | `Java` | 2026-10-30 |
-| 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-10-25 |
+| 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 1624 | [Largest Substring Between Two Equal Characters](problems/1624-Largest-Substring-Between-Two-Equal-Characters) | 🟩 Easy | `Java` | 2026-12-05 |
 | 1748 | [Sum of Unique Elements](problems/1748-Sum-of-Unique-Elements) | 🟩 Easy | `Java` | 2026-11-10 |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-Check-if-All-As-Appears-Before-All-Bs) | 🟩 Easy | `Java` | 2026-11-22 |
