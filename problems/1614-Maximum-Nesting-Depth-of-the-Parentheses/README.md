@@ -2,7 +2,7 @@
 
 # 1614. Maximum Nesting Depth of the Parentheses
 
-![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-Java-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-3-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--10--27-605d5d?style=for-the-badge&labelColor=1a1a2e)
+![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-Java-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-4-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--12--08-605d5d?style=for-the-badge&labelColor=1a1a2e)
 
 [![View on LeetCode](https://img.shields.io/badge/View%20on-LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=ffa116)](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/)
 
@@ -15,18 +15,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: String, Stack, Bracket Sequences — best runtime 0 ms (Beats 100%), best memory 42.5 MB (Beats 91%)" src="panel-dark.svg">
+  <img alt="Topics: String, Stack, Bracket Sequences — best runtime 0 ms (Beats 100%), best memory 41.8 MB (Beats 98%)" src="panel-dark.svg">
 </picture>
 
 </div>
+
+> **New personal best** — Runtime improved on this submission.
 
 ### HOW IT WENT
 
 | | |
 |:--|:--|
-| **Attempts** | 3 before accepted |
-| **Time to solve** | 52 h 52 min |
-| **Verdicts** | ✅ Accepted → ✅ Accepted → ✅ Accepted |
+| **Attempts** | 4 before accepted |
+| **Time to solve** | 1059 h 18 min |
+| **Verdicts** | ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted |
 
 ---
 
@@ -36,13 +38,14 @@ _No notes yet._
 
 ---
 
-### SOLUTIONS (3)
+### SOLUTIONS (4)
 
 | # | File | Language | Date |
 |:-:|------|:--------:|:----:|
-| 1 | [sol1.java](./sol1.java) | `Java` | 2026-10-27 |
-| 2 | [sol2.java](./sol2.java) | `Java` | 2026-10-27 |
-| 3 | [sol3.java](./sol3.java) | `Java` | 2026-10-27 ← **latest** |
+| 1 | [sol1.java](./sol1.java) | `Java` | 2026-12-08 |
+| 2 | [sol2.java](./sol2.java) | `Java` | 2026-12-08 |
+| 3 | [sol3.java](./sol3.java) | `Java` | 2026-12-08 |
+| 4 | [sol4.java](./sol4.java) | `Java` | 2026-12-08 ← **latest** |
 
 ---
 
