@@ -31,7 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
-| 12 | [Integer to Roman](problems/0012-Integer-to-Roman) | 🟧 Medium | `Java` | 2026-12-09 |
+| 12 | [Integer to Roman](problems/0012-Integer-to-Roman) | 🟧 Medium | `Java` | 2026-12-10 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 802 | [Find Eventual Safe States](problems/0802-Find-Eventual-Safe-States) | 🟧 Medium | `Java` | 2026-12-08 |
 | 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-08 |
@@ -83,7 +83,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3 | [Longest Substring Without Repeating Characters](problems/0003-Longest-Substring-Without-Repeating-Characters) | 🟧 Medium | `Java` | 2026-10-23 |
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-11-24 |
-| 12 | [Integer to Roman](problems/0012-Integer-to-Roman) | 🟧 Medium | `Java` | 2026-12-09 |
+| 12 | [Integer to Roman](problems/0012-Integer-to-Roman) | 🟧 Medium | `Java` | 2026-12-10 |
 | 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-11-29 |
 | 45 | [Jump Game II](problems/0045-Jump-Game-II) | 🟧 Medium | `Java` | 2026-11-11 |
 | 49 | [Group Anagrams](problems/0049-Group-Anagrams) | 🟧 Medium | `Java` | 2026-11-25 |
